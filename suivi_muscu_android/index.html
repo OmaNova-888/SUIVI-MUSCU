@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151a18">
+  <meta name="description" content="Suivi simple de tes séances de musculation">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>Suivi Muscu</title>
+</head>
+<body>
+  <header class="top">
+    <div><p class="eyebrow">TON CARNET D'ENTRAÎNEMENT</p><h1>Suivi <span>Muscu</span></h1></div>
+    <div class="status" id="saveStatus">● Enregistré</div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="section-head"><div><p class="eyebrow">NOUVELLE SÉANCE</p><h2>On s'entraîne ?</h2></div></div>
+      <div class="tabs" role="tablist" aria-label="Choisir une séance">
+        <button class="tab active" data-session="A">Séance A</button>
+        <button class="tab" data-session="B">Séance B</button>
+        <button class="tab" data-session="C">Séance C <small>optionnelle</small></button>
+      </div>
+      <div class="session-meta">
+        <label for="sessionDate">Date</label>
+        <input id="sessionDate" type="date">
+      </div>
+      <div id="exerciseList" class="exercise-list"></div>
+      <button id="saveWorkout" class="primary">Enregistrer la séance</button>
+      <p class="hint">Tu peux laisser un exercice vide si tu ne l'as pas fait.</p>
+    </section>
+
+    <section class="panel history-panel">
+      <div class="section-head"><div><p class="eyebrow">TES ENTRAÎNEMENTS</p><h2>Historique</h2></div><span class="count" id="historyCount">0 séance</span></div>
+      <div id="historyList" class="history-list"></div>
+    </section>
+  </main>
+
+  <footer> tes données restent enregistrées sur cet appareil.</footer>
+  <script src="app.js"></script>
+</body>
+</html>

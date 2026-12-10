@@ -1,0 +1,10 @@
+{
+  "name": "Suivi Muscu",
+  "short_name": "Muscu",
+  "description": "Carnet simple de suivi des séances de musculation",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101412",
+  "theme_color": "#151a18",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

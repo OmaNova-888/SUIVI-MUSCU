@@ -1,0 +1,19 @@
+SUIVI MUSCU — installation Android
+
+Cette petite application fonctionne dans un navigateur et garde l'historique sur l'appareil (stockage local du navigateur).
+
+Pour l'installer comme une application :
+1. Héberge le contenu de ce dossier sur un hébergement HTTPS (par exemple GitHub Pages ou Netlify).
+2. Ouvre l'adresse du site dans Chrome sur ton Android.
+3. Menu ⋮ > « Ajouter à l'écran d'accueil » ou « Installer l'application ».
+
+Important :
+- Ne vide pas les données du navigateur, sinon l'historique local peut être effacé.
+- Les données ne sont pas synchronisées entre appareils.
+- Fais une sauvegarde manuelle si tu changes de téléphone (une fonction d'export pourra être ajoutée ensuite).
+
+Fonctions :
+- Séances A, B et C préchargées.
+- Saisie du poids et des répétitions série par série.
+- Historique daté avec possibilité de supprimer une séance.
+- Utilisable hors connexion après le premier chargement.
